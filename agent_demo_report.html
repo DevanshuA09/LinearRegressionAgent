@@ -1,0 +1,236 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>AI Regression Agent Report</title>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    margin: 40px;
+                    background-color: #f5f5f5;
+                }
+                .container {
+                    max-width: 1000px;
+                    margin: auto;
+                    background: white;
+                    padding: 30px;
+                    border-radius: 10px;
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+                h1 {
+                    color: #2c3e50;
+                    border-bottom: 3px solid #3498db;
+                    padding-bottom: 10px;
+                }
+                h2 {
+                    color: #34495e;
+                    margin-top: 30px;
+                }
+                .metric {
+                    background: #ecf0f1;
+                    padding: 15px;
+                    margin: 10px 0;
+                    border-radius: 5px;
+                    border-left: 4px solid #3498db;
+                }
+                .recommendation {
+                    background: #d5f4e6;
+                    padding: 20px;
+                    margin: 20px 0;
+                    border-radius: 5px;
+                    border-left: 4px solid #27ae60;
+                }
+                .warning {
+                    background: #ffe5e5;
+                    padding: 15px;
+                    margin: 10px 0;
+                    border-radius: 5px;
+                    border-left: 4px solid #e74c3c;
+                }
+                .suggestion {
+                    background: #fff3cd;
+                    padding: 15px;
+                    margin: 10px 0;
+                    border-radius: 5px;
+                    border-left: 4px solid #f39c12;
+                }
+                .confidence {
+                    font-size: 24px;
+                    font-weight: bold;
+                    color: #27ae60;
+                    text-align: center;
+                    margin: 20px 0;
+                }
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin: 20px 0;
+                }
+                th, td {
+                    padding: 12px;
+                    text-align: left;
+                    border-bottom: 1px solid #ddd;
+                }
+                th {
+                    background-color: #3498db;
+                    color: white;
+                }
+                .footer {
+                    margin-top: 40px;
+                    text-align: center;
+                    color: #7f8c8d;
+                    font-size: 12px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>🤖 AI Regression Agent Report</h1>
+                <p><strong>Generated:</strong> 2025-10-01 17:51:34</p>
+
+                <div class="confidence">
+                    Confidence Level: 90%
+                </div>
+
+                <h2>📊 Dataset Overview</h2>
+                <div class="metric">
+                    <strong>Samples:</strong> 100<br>
+                    <strong>Features:</strong> 20<br>
+                    <strong>Sparsity:</strong> 0.0%<br>
+                    <strong>Outliers:</strong> 16.0%<br>
+                    <strong>Condition Number:</strong> 2.35
+                </div>
+
+                <h2>💡 Recommended Configuration</h2>
+                <div class="recommendation">
+                    <table>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Value</th>
+                        </tr>
+                        <tr>
+                            <td>Optimizer</td>
+                            <td><strong>ADAM</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Regularization</td>
+                            <td><strong>L2</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Learning Rate</td>
+                            <td><strong>0.001</strong></td>
+                        </tr>
+                        <tr>
+                            <td>Alpha</td>
+                            <td><strong>0.01</strong></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <h2>🧠 Reasoning</h2>
+        
+                <div class="metric">
+                    <h3>Optimizer</h3>
+                    <p>Selected **Adam** optimizer for your moderate dataset (100 samples). Adam combines the benefits of momentum and adaptive learning rates, making it robust for mid-sized problems.</p>
+                </div>
+            
+                <div class="metric">
+                    <h3>Regularization</h3>
+                    <p>Selected **light L2 regularization** (α=0.01) as a precaution. While data quality is good, mild regularization prevents overfitting without significantly biasing estimates.</p>
+                </div>
+            
+                <div class="metric">
+                    <h3>Learning Rate</h3>
+                    <p>Set learning rate to 0.001 for ADAM. Adaptive optimizers use smaller base rates because they automatically adjust per-parameter learning rates during training.</p>
+                </div>
+            
+            <h2>🎯 Top Features (by Target Correlation)</h2>
+            <table>
+                <tr>
+                    <th>Feature Index</th>
+                    <th>Correlation</th>
+                    <th>Strength</th>
+                </tr>
+        
+                <tr>
+                    <td>Feature 3</td>
+                    <td>0.5290</td>
+                    <td>Strong</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 9</td>
+                    <td>0.4204</td>
+                    <td>Moderate</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 13</td>
+                    <td>0.3443</td>
+                    <td>Moderate</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 2</td>
+                    <td>0.3407</td>
+                    <td>Moderate</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 8</td>
+                    <td>0.3062</td>
+                    <td>Moderate</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 14</td>
+                    <td>0.3020</td>
+                    <td>Moderate</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 16</td>
+                    <td>0.2961</td>
+                    <td>Weak</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 0</td>
+                    <td>0.2561</td>
+                    <td>Weak</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 12</td>
+                    <td>0.2500</td>
+                    <td>Weak</td>
+                </tr>
+            
+                <tr>
+                    <td>Feature 6</td>
+                    <td>0.2191</td>
+                    <td>Weak</td>
+                </tr>
+            
+            </table>
+
+            <h2>📝 Next Steps</h2>
+            <div class="metric">
+                <ol>
+                    <li>Create model using <code>agent.create_model()</code></li>
+                    <li>Consider standardizing features for better convergence</li>
+                    <li>Train with validation split for early stopping</li>
+                    <li>Monitor training history for overfitting</li>
+                    <li>Evaluate on held-out test set</li>
+                </ol>
+            </div>
+
+            <div class="footer">
+                <p>Report generated by AI Regression Agent v1.0.0</p>
+                <p>Advanced Linear Regression Framework</p>
+            </div>
+
+            </div>
+        </body>
+        </html>
+        

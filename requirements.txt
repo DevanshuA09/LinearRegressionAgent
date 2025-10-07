@@ -1,0 +1,36 @@
+# Linear Regression from Scratch - Professional Implementation
+# Requirements for Python 3.10+ (tested on 3.13, macOS arm64)
+
+# --- Core scientific stack (3.13 wheels available) ---
+numpy>=2.1.2
+pandas>=2.2.3         # first pandas generally compatible with 3.13
+scipy>=1.14.1         # adds official 3.13 wheels
+
+# --- ML ---
+scikit-learn>=1.6.0   # 1.6 adds py3.13 support
+
+# --- Visualization ---
+matplotlib>=3.9.0
+seaborn>=0.13.2
+plotly>=5.22.0
+
+# --- Jupyter environment ---
+jupyter>=1.0.0
+jupyterlab>=4.2.0     # Lab 4 supports Python 3.9–3.13
+notebook>=7.2.0
+ipython>=8.25.0
+ipywidgets>=8.1.0
+
+# --- Dev & code quality ---
+black>=25.0.0
+flake8>=7.0.0
+mypy>=1.10.0
+
+# --- Stats / methods ---
+statsmodels>=0.14.2
+pingouin>=0.5.4
+
+# --- Export / docs ---
+nbconvert>=7.16.0
+sphinx>=7.3.0
+sphinx-rtd-theme>=1.3.0
